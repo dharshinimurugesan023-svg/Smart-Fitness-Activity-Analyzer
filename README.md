@@ -16,6 +16,20 @@ Smart Fitness Activity Analyzer analyzes user fitness information and predicts a
 - Activity prediction
 - Data visualization
 
+## Application Screenshots
+
+### Home Page
+![Home Page](home.png)
+
+### Fitness Input
+![Fitness Input](fitness-input.png)
+
+### Analysis Result
+![Analysis Result](analysis-result.png)
+
+### Activity Prediction
+![Activity Prediction](activity-prediction.png)
+
 ## Technologies Used
 
 - Python
